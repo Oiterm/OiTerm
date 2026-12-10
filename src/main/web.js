@@ -83,6 +83,7 @@ class WebManager {
       nodeIntegration: false, nodeIntegrationInSubFrames: false, nodeIntegrationInWorker: false,
       contextIsolation: true, sandbox: true, webSecurity: true, allowRunningInsecureContent: false,
       webviewTag: false, plugins: false, experimentalFeatures: false, spellcheck: false, javascript: true,
+      devTools: !require('electron').app.isPackaged,
     });
     params.partition = PARTITION;
     // 팝업은 허용해야 setWindowOpenHandler까지 오고, 거기서 항상 거절 후 OiTerm 새 탭으로 연다
