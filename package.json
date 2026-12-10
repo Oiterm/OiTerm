@@ -1,7 +1,7 @@
 {
   "name": "oiterm",
   "productName": "OiTerm",
-  "version": "2.2.3",
+  "version": "2.2.4",
   "description": "네트워크 엔지니어용 SSH / Telnet / 시리얼 터미널",
   "main": "src/main/main.js",
   "author": "OiTerm",
@@ -21,16 +21,16 @@
     "@xterm/addon-fit": "^0.11.0",
     "@xterm/addon-search": "^0.16.0",
     "@xterm/xterm": "^6.0.0",
-    "basic-ftp": "^6.2.3",
+    "basic-ftp": "^6.2.6",
     "iconv-lite": "^0.7.3",
     "node-pty": "^1.1.0",
     "serialport": "^13.0.0",
     "ssh2": "^1.17.0",
-    "ws": "^8.22.0",
+    "ws": "^8.23.1",
     "zmodem.js": "^0.1.10"
   },
   "devDependencies": {
-    "electron": "^45.2.1",
+    "electron": "^45.6.1",
     "electron-builder": "^26.18.0",
     "esbuild": "^0.28.2",
     "oui-data": "^2.1.48"
