@@ -88,13 +88,15 @@ function createWindow() {
       sandbox: true,
       spellcheck: false,
       webviewTag: true, // 웹 GUI 탭용. 붙일 때 web.js가 설정을 강제로 잠금
+      devTools: !app.isPackaged, // 배포본에선 개발자 도구 자체를 끔 (F12 실수로 안 열리게)
     },
   });
   if (store.data.windowMaximized) win.maximize();
   win.loadFile(path.join(__dirname, '..', 'renderer', 'index.html'));
 
   win.webContents.on('before-input-event', (e, input) => {
-    if (input.type === 'keyDown' && input.key === 'F12') { win.webContents.toggleDevTools(); e.preventDefault(); }
+    // 개발 중에만 F12로 개발자 도구. 배포본에선 F12가 터미널(장비)로 그대로 감
+    if (!app.isPackaged && input.type === 'keyDown' && input.key === 'F12') { win.webContents.toggleDevTools(); e.preventDefault(); }
   });
   // 새 창은 절대 안 띄움. http(s) 링크만 기본 브라우저로 (file:, ms-msdt: 같은 위험한 주소 차단)
   win.webContents.setWindowOpenHandler(({ url }) => { if (isWebUrl(url)) shell.openExternal(url); return { action: 'deny' }; });
