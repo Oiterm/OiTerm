@@ -1,7 +1,9 @@
 'use strict';
 const path = require('path');
 const fs = require('fs');
-const { app, BrowserWindow, ipcMain, dialog, shell, clipboard, Menu, session, net } = require('electron');
+const { app, BrowserWindow, ipcMain, dialog, shell, clipboard, Menu, session, net, nativeTheme } = require('electron');
+// UI가 어두운 테마라 Windows 제목 표시줄·메뉴·대화상자도 어둡게
+nativeTheme.themeSource = 'dark';
 const { Store } = require('./store');
 const { ConnectionManager } = require('./connections');
 const { importSecureCRT } = require('./importer');
@@ -79,7 +81,7 @@ function createWindow() {
     minWidth: 800,
     minHeight: 500,
     title: 'OiTerm',
-    backgroundColor: '#1b1d23',
+    backgroundColor: '#1f1f1f',
     icon: path.join(__dirname, '..', '..', 'build', 'icon.png'),
     webPreferences: {
       preload: path.join(__dirname, '..', 'preload.js'),

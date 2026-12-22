@@ -3,7 +3,7 @@
 
 const THEMES = {
   dark: {
-    background: '#16181d', foreground: '#d8dbe2', cursor: '#e8e8e8', cursorAccent: '#16181d', selectionBackground: '#3a5a8c',
+    background: '#1f1f1f', foreground: '#d8dbe2', cursor: '#e8e8e8', cursorAccent: '#1f1f1f', selectionBackground: '#3a5a8c',
     black: '#2a2e36', red: '#ef6b73', green: '#8fd18b', yellow: '#e8c56d', blue: '#61a6f5', magenta: '#c88df0', cyan: '#4fd1d9', white: '#c9cdd5',
     brightBlack: '#6b7280', brightRed: '#ff7b84', brightGreen: '#5ee08a', brightYellow: '#ffd866', brightBlue: '#7cb7ff', brightMagenta: '#e09cff', brightCyan: '#6ee7ee', brightWhite: '#ffffff',
   },
